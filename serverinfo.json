@@ -1,0 +1,21 @@
+{
+  "createdAt": "15/12/2026",
+  "description": "Nexus Minigames é um servidor de minigames de SA-MP (San Andreas Multiplayer).",
+  "links": {
+    "discord": "https://github.com/Marcos19951/nexus",
+    "instagram": "https://github.com/Marcos19951/nexus",
+    "whatsapp": "https://github.com/Marcos19951/nexus",
+    "youtube": "https://github.com/Marcos19951/nexus"
+  },
+  "name": "Nexus Minigames",
+  "owners": [
+    {
+      "github": "https://github.com/Marcos19951",
+      "instagram": "",
+      "name": "Marcos",
+      "username": "Quinho",
+      "website": "https://github.com/Marcos19951/nexus"
+    }
+  ],
+  "serverVersion": "V0.1"
+}
